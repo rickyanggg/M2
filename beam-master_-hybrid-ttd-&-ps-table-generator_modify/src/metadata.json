@@ -1,0 +1,5 @@
+{
+  "name": "Beam Master: Hybrid TTD & PS Table Generator_Modify",
+  "description": "Add PS BITS calculate\nAdd chip groups\ncustom mapping\nAZ EL transform THETA PHI\n\n",
+  "requestFramePermissions": []
+}
